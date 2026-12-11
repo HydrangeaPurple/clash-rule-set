@@ -18,6 +18,9 @@ payload:
   - PROCESS-NAME,nekobox_core.exe
   - PROCESS-NAME,nekoray_core.exe
   - PROCESS-NAME,ProxiFyre.exe
+  # 放行内网穿透
+  - PROCESS-NAME,tailscaled.exe
+  - PROCESS-NAME,lucky.exe
   # 放行BT软件
   #- PROCESS-NAME,aria2c.exe
   - PROCESS-NAME,jxaria2c.exe
@@ -33,8 +36,6 @@ payload:
   - PROCESS-NAME,baidunetdiskhost.exe
   # 放行游戏的域名
   - DOMAIN,webapi.lowiro.com
-  # 放行内网穿透
-  - PROCESS-NAME,lucky.exe
   # 放行公司的vpn
   - PROCESS-NAME,EasyConnect.exe
   - PROCESS-NAME,AnyConnect.exe

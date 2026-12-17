@@ -18,6 +18,8 @@ payload:
   - PROCESS-NAME,nekobox_core.exe
   - PROCESS-NAME,nekoray_core.exe
   - PROCESS-NAME,ProxiFyre.exe
+  # 放行抓包软件
+  - PROCESS-NAME,Fiddler.exe
   # 放行BT软件
   #- PROCESS-NAME,aria2c.exe
   - PROCESS-NAME,jxaria2c.exe

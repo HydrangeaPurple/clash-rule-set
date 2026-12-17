@@ -20,6 +20,7 @@ payload:
   - PROCESS-NAME,ProxiFyre.exe
   # 放行抓包软件
   - PROCESS-NAME,Fiddler.exe
+  - PROCESS-NAME,Reqable.exe
   # 放行内网穿透
   - PROCESS-NAME,tailscaled.exe
   - PROCESS-NAME,lucky.exe
